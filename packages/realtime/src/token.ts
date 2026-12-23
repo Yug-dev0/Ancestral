@@ -22,7 +22,7 @@ const DEV_SECRET = 'ancestral-dev-secret-change-me';
 export function collabSecret(env: NodeJS.ProcessEnv = process.env): string {
   const s = env['ANCESTRAL_COLLAB_SECRET'] ?? env['LINEAGE_COLLAB_SECRET'];
   if (s) return s;
-  if (env['NODE_ENV'] === 'production' && env['ANCESTRAL_ALLOW_DEV_SECRET'] !== '1' && env['LINEAGE_ALLOW_DEV_SECRET'] !== '1') {
+  if (env['NODE_ENV'] === 'production') {
     throw new Error('Set ANCESTRAL_COLLAB_SECRET (the same value for the web app and the collaboration server).');
   }
   return DEV_SECRET;

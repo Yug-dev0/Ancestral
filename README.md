@@ -25,7 +25,7 @@ Requires Node 22+ and pnpm 10. Configuration, all optional for local use:
 | Variable | Used by | Default |
 |---|---|---|
 | `ANCESTRAL_DATA_DIR` | web, collab | `apps/web/.ancestral` |
-| `ANCESTRAL_COLLAB_SECRET` | web, collab (same value) | a fixed dev secret; **required** when `NODE_ENV=production` |
+| `ANCESTRAL_COLLAB_SECRET` | web, collab (same value) | a fixed local-development secret; **required in production** (no development-secret override) |
 | `ANCESTRAL_COLLAB_URL` | web | `ws://<page host>:1234` |
 | `ANCESTRAL_COLLAB_PORT` | collab | `1234` |
 
